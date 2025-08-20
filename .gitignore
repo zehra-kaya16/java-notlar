@@ -1,0 +1,24 @@
+# Java derleme çıktıları
+*.class
+bin/
+out/
+target/
+build/
+
+# Paket yöneticileri
+.gradle/
+.mvn/
+.gradle/
+**/build/
+**/target/
+
+# IntelliJ / VS Code
+.idea/
+*.iml
+.vscode/
+
+# Log/geçici
+*.log
+Thumbs.db
+.DS_Store
+~$*.docx
